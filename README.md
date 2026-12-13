@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Waving Gradient Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:1E1B4B,100:00D2FF&height=210&section=header&text=Kishan%20Maurya&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20DevSecOps%20%26%20Azure%20Platform%20Engineer&descSize=20&descAlignY=62&font=Outfit&animation=twinkling" width="100%" alt="Kishan Maurya Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:1E1B4B,100:00D2FF&height=210&section=header&text=Kishan%20Maurya&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20DevSecOps%20%E2%80%A2%20Azure%20Platform%20Engineer&descSize=20&descAlignY=62&font=Outfit&animation=twinkling" width="100%" alt="Kishan Maurya Banner"/>
 
 <!-- Dual Animated Typing SVGs -->
 <a href="https://www.linkedin.com/in/kishan-devops">
@@ -304,4 +304,4 @@ flowchart LR
 </div>
 
 <!-- Waving Gradient Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D2FF,50:1E1B4B,100:0A1120&height=120&section=footer&text=Open%20to%20Principal%20DevSecOps%20%26%20Cloud%20Platform%20Opportunities&fontSize=18&fontColor=E2E8F0&fontAlignY=70&font=Outfit" width="100%" alt="Footer Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D2FF,50:1E1B4B,100:0A1120&height=120&section=footer&text=Principal%20DevSecOps%20%E2%80%A2%20Cloud%20Platform%20Architecture&fontSize=18&fontColor=E2E8F0&fontAlignY=70&font=Outfit" width="100%" alt="Footer Banner"/>
